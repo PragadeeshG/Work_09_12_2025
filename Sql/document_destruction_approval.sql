@@ -1,0 +1,16 @@
+create table if not exists document_destruction_approval(
+approval_id bigint not null,
+cycle_id bigint null,
+approver_name varchar(255) null,
+approver_role varchar(255) null,
+approval_status varchar(255) null,
+approval_date varchar(255) null,
+comments varchar(255) null,
+approved_documents_count bigint null,
+rejected_documents_count bigint null,
+reviewed_by varchar(255) null,
+reviewed_string varchar(255) null,
+finalized_by varchar(255) null,
+finalized_string varchar(255) null,
+audit_reference varchar(255) null,
+constraint document_destruction_approval_pk primary key(approval_id));

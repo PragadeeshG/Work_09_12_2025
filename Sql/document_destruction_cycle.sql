@@ -1,0 +1,15 @@
+create table if not exists document_destruction_cycle(
+cycle_id bigint not null,
+cycle_name varchar(255) null,
+document_type varchar(255) null,
+retention_category varchar(255) null,
+scheduled_date varchar(255) null,
+initiated_by varchar(255) null,
+total_documents bigint null,
+eligible_documents bigint null,
+ineligible_documents bigint null,
+cycle_status varchar(255) null,
+review_deadline varchar(255) null,
+destruction_method varchar(255) null,
+remarks varchar(255) null,
+constraint document_destruction_cycle_pk primary key(cycle_id));
